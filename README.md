@@ -36,3 +36,7 @@ The complete MVP provides:
 ## Arcade metadata
 
 See [docs/arcade-metadata.md](docs/arcade-metadata.md) for the game-owned manifest and screenshot provenance.
+
+## TypeScript source
+
+Run `npm ci`, `npm run typecheck`, and `npm run build` when changing the game. Commit the emitted `game.js` with `game.ts`; the static Pages entry uses that JavaScript directly.
